@@ -47,5 +47,9 @@ namespace RestfulBookerAutomation.Tests.API.Clients
                 request.AddCookie("token", _token);
             return await _client.ExecuteAsync(request);
         }
+        testing purposes only
+        public void SetToken(string token)
+        {            _token = token;
+        }
     }
 }
